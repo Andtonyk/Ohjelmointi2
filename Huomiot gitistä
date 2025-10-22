@@ -1,1 +1,8 @@
+Basics
 
+Koska tässä liikutaan command panelissa, on hyvä kerrata perustoiminnot.
+
+Liikkuminen kansio-rakenteissa on helpointa JOS käytät seuraavaa tapaa cd + kansio-rakenteen osoite otettuna suoraan kansio-sijainnista.
+Esimerkiksi cd C:\Users\An2\Desktop -> Tämä veisi Desktopin rakenteisiin.
+
+Gitin
